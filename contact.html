@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<link rel="stylesheet" href="./bags.css">
+
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+
+  <link rel="shortcut icon" href="./logo_img-removebg-preview (1).png" type="image/x-icon">
+
+</head>
+<body>
+    <div class="navbar">
+
+<a href="./home.html">HOME</a>
+<a href="./about.html">ABOUT</a>
+<a href="./contact.html">CONTACT</a>
+
+    </div>
+</form>
+<div>
+<center>
+
+<div class="contactform">
+
+
+<h1>
+  <br>
+  <br>
+  CONTACT FORM:</h1>
+<br>
+
+
+<label for="">
+ NAME:
+<input type="text" name="name" id="name">
+</label>
+<br>
+<br>
+<br>
+<label for="">
+last  NAME:
+<input type="text" name="last name" id="lastname">
+
+</label>
+<br>
+<br>
+<br>
+<label for="">
+E-MAIL:
+<input type="email" name="email" id="email">
+</label>
+<br>
+<br>
+<br>
+<label for="">
+CONTACT NO:
+<input type="tel" name="tel" id="tel">
+</label>
+<br>
+<br>
+<br>
+
+<label for="">    
+<input type="button" value="SUBMIT" class="button" onclick="submit()">
+</label>
+
+</div>
+</form>
+<script>
+
+function submit() {
+
+let name = document.getElementById("name").value;
+let lastname = document.getElementById("lastname").value;
+let email = document.getElementById("email").value;
+let tel = document.getElementById("tel").value;
+
+
+
+if (name == "neha" && lastname == "ramzani" && email == "neha@gmail.com" &&  tel == "12345" ) {
+
+alert ("Thankyou for submitting the form");
+
+}
+
+else {
+
+ alert ("login failed");
+
+}
+}
+</script>
+</center>
+
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<center>
+<div class="location">
+
+<h1>LOCATION:</h1>
+<br>
+<br>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d115731.06445681826!2d67.026918!3d24.9798644!3m2!1i1024!2i768!4f13.1!2m1!1slocation%20for%20bag%20company!5e0!3m2!1sen!2s!4v1755502905612!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+</center>
+
+
+
+<div class="footer">
+
+<p>BAG designed in PAKISTAN</p>
+
+</div>
+</body>
+</html>

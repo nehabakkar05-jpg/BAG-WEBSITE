@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<link rel="stylesheet" href="./bags.css">
+
+</head>
+<body>
+    
+<div class="form">
+
+<br> <br>
+
+<label for="">
+USERNAME:
+<br>
+<input type="e-mail" name="username" id="username" class="user">
+</label>
+
+<br>
+
+<br>
+
+<label for="">
+PASSWORD:
+
+<br>
+
+<input type="password" name="password" id="password" class="pass">
+</label>
+
+<br>
+
+<br>
+
+<label for="">    
+<input type="button" value="SUBMIT" class="button" onclick="test()">
+</label>
+
+<br> <br> <br>
+
+</div>
+
+<script>
+
+function test() {
+
+let username = document.getElementById ("username").value;
+
+let password = document.getElementById ("password").value;
+
+if (username == "NEHARAMZANI@GMAIL.COM" && password == "NEHA") {
+
+alert ("login successful");
+
+window.open ("home.html");
+
+}
+
+else { 
+    
+   alert  ("login failed");
+
+}
+
+}
+
+</script>
+</body>
+</html>
